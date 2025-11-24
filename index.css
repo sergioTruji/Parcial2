@@ -1,0 +1,38 @@
+.escala-16-9 {
+    aspect-ratio: 16/9;
+}
+.soundcloud {
+    max-width: 1000px;
+    width: 90%;
+    margin: 0;
+}
+header {
+    background-color: aliceblue;
+    a {
+        display: block;
+        outline: 2px solid;
+    }
+}
+a:link {
+    color: brown;
+}
+a:visited {
+    color: chocolate;
+}
+a:hover {
+    background-color: rgb(165, 175, 184);
+    font-size: 18px;
+    border-radius: 20px;
+    text-shadow: 0 0 3px beige;
+}
+a:active {
+    background-color: black;
+}
+.hero {
+    padding: 200px 50px;
+    font-size: 3rem;
+    background-image: url(https://cinemaniaticos.com/cdn/shop/articles/conjuro_1920x.progressive.jpg?v=1693342816);
+}
+article p {
+    color:rgb(15, 14, 83);
+}
